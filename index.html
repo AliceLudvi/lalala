@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psí Skok 🐕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🐕 Psí Skok 🐕</h1>
+            <p class="subtitle">Skákej přes překážky!</p>
+        </header>
+
+        <div class="game-wrapper">
+            <div class="score-display">
+                <span class="score-label">Skóre:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+
+            <div class="game-container" id="gameContainer">
+                <div class="dog-player" id="dogPlayer">
+                    <img src="Copilot_20260622_112427.png" alt="Copilot" class="copilot-image">
+                </div>
+
+                <div class="obstacles" id="obstacles"></div>
+                <div class="ground"></div>
+            </div>
+
+            <div class="game-info" id="gameInfo">
+                <p>Zmáčkni <strong>MEZERNÍK</strong> pro skok! 🚀</p>
+            </div>
+
+            <div class="game-over-screen" id="gameOverScreen" style="display: none;">
+                <div class="game-over-content">
+                    <h2>KONEC HRY! 💀</h2>
+                    <p class="final-score">Tvoje skóre: <span id="finalScore">0</span></p>
+                    <button class="restart-button" id="restartBtn">Hrát znovu 🔄</button>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Skákej a unikni překážkám! 🐾</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
